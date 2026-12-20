@@ -1,6 +1,8 @@
-<h1 align="center">¡Hola! 👋 Soy Joahan Hernández</h1>
+<h1 align="center"><code>!Hola, Bienvenido a mi GitHub!</code></h1>
 
-
+<p align="center">
+  <img src="banner.svg" alt="Banner de Joahan Hernández: Desarrollador .NET, IA y datos" width="100%" />
+</p>
 
 <p align="center">
   <b>Ingeniero en Computación (IPN) · Desarrollador .NET · Futuro desarrollador de soluciones con IA 🤖</b>
@@ -125,4 +127,3 @@ Soy miembro del **[AWS User Group Ciudad de México](https://www.meetup.com/awsu
 <p align="center">
   <a href="https://www.linkedin.com/in/johan-hernandez-granados"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:hernandez.granados.johan.ipn@gmail.com"><img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>![Uploading banner.svg…]()
