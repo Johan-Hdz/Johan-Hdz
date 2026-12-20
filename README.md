@@ -114,16 +114,14 @@ Soy miembro del **[AWS User Group Ciudad de México](https://www.meetup.com/awsu
 - 💃 **Amante del arte de bailar**.
 - 🍳 **Amante del arte de cocinar**.
 
-> 🔍 **Frase favorita**
->
-> *"Si tienes la fuerza de voluntad de aprender o de hacer algo, lo único que te puede detener es la muerte."*
->
-> — **[Salvador E. Venegas-Andraca](https://www.linkedin.com/in/venegasandraca/)**
+<h3 align="center">🔍 Frase favorita</h3>
 
----
-
-## 📫 Contacto
+<h3 align="center">
+  <i>"Si tienes la fuerza de voluntad de aprender o de hacer algo, lo único que te puede detener es la muerte."</i>
+</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/johan-hernandez-granados"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:hernandez.granados.johan.ipn@gmail.com"><img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  — <b><a href="https://www.linkedin.com/in/venegasandraca/">Salvador E. Venegas-Andraca</a></b>
+</p>
+
+---
