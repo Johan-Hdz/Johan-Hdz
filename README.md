@@ -1,10 +1,4 @@
-<h1 align="center">
-  <img src="ia-icon.svg" alt="Chip de IA" width="80" align="left" />
-  <img src="assets/spacer.svg" alt="" width="80" align="right" />
-  <code>Console.WriteLine("¡Bienvenido!");</code>
-</h1>
-
-<br clear="all" />
+# Bienvenido a mi GitHub
 
 <p align="center">
   <img src="banner.svg" alt="Banner de Joahan Hernández: Desarrollador .NET, IA y datos" width="100%" />
